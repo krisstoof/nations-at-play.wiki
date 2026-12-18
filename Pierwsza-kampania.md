@@ -1,4 +1,4 @@
-<!-- nap-wiki b4dd0b19ab6ca01cb01eab864df5e43a0820d1523807fd9caf316e914e0a08d5 -->
+<!-- nap-wiki c3b92bc160786ae2063be204e5d7fa916f97af3078aa137558f97d9f1a39106b -->
 # Pierwsza kampania w Polsce
 
 Jeśli masz paczkę Windows, wypakuj całe archiwum. Zostaw pliki EXE i PCK razem. Przy uruchomieniu ze źródeł najpierw [przygotuj mapę](Rozwoj).
@@ -8,8 +8,9 @@ Jeśli masz paczkę Windows, wypakuj całe archiwum. Zostaw pliki EXE i PCK raze
 1. Gra zaczyna się na pauzie. Wybierz województwo lewym przyciskiem myszy. W prawym panelu odczytaj ludność i stan infrastruktury.
 2. Przełącz widok ludnościowy w lewym panelu. Kolor pokazuje liczbę osób. Duży obszar w ciemniejszym kolorze może mieć niższą gęstość zaludnienia niż mały region.
 3. Porównaj prognozy małego projektu w dwóch województwach. Zatwierdź jedną inwestycję. Budżet spada już w momencie akceptacji.
-4. Uruchom czas. Przy 1× dzień trwa domyślnie dwie sekundy. 2× i 4× przyspieszają kolejne dni bez zmiany zasad rozliczeń.
+4. Uruchom czas. Przy poziomie 1 kampania wykonuje jeden dzień na sekundę; poziomy 2–5 wykonują 3, 7, 15 i 30 dni na sekundę. Każdy krok nadal rozlicza pełny dzień.
 5. Zapisz grę w trakcie prac. Wczytaj, sprawdź postęp i wznów zegar. Po 30 dniach realizacji mały projekt podnosi indeks o dwa punkty. Porównaj kolejny dzień rozliczeniowy z prognozą.
+6. Klawisz E lub **Do wydarzenia** przewija do najbliższego ukończenia inwestycji. Sprawdź datę i raporty, a potem wybierz zwykłą szybkość albo zatrzymaj grę.
 
 ## Sterowanie
 
@@ -21,6 +22,10 @@ Jeśli masz paczkę Windows, wypakuj całe archiwum. Zostaw pliki EXE i PCK raze
 | Zapis ręczny | Menu lub Escape otwiera okno slotów. |
 | Szybki zapis | F5 nadpisuje szybki zapis. |
 | Szybki odczyt | F9 prosi o potwierdzenie. Zegar po odczycie jest zatrzymany. |
+| Pauza / wznowienie | Space. |
+| Szybkość | Klawisze 1–5: 1, 3, 7, 15 lub 30 dni na sekundę. |
+| Jeden dzień | N wykonuje pełny dzień podczas pauzy. |
+| Następne ukończenie inwestycji | E albo **Do wydarzenia**; ponowne E, Space, **Zatrzymaj**, wybór szybkości, menu zapisu lub utrata fokusu zatrzymuje przewijanie. |
 
 Trzy zwykłe sloty i szybki zapis znajdują się w katalogu użytkownika Godota pod `user://saves/`. Przed zmianą wersji zachowaj kopię całego folderu. [Opis formatu zapisu](https://github.com/krisstoof/nations-at-play/blob/main/docs/architecture/SAVE_GAME.md).
 

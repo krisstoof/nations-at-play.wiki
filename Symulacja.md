@@ -1,5 +1,11 @@
-<!-- nap-wiki 50b8342e47c8b3f8b916314ed90442138e55f7dc4da7c76705747fcf850de024 -->
+<!-- nap-wiki 66fd6d75fd6490ad3cde1be645543b524df196b5403fdbc0a1b48bab04fe3c1b -->
 # Gospodarka i ludność
+
+## Tempo i wydarzenia
+
+Kampania zaczyna się na pauzie. Pięć poziomów szybkości wykonuje odpowiednio 1, 3, 7, 15 lub 30 pełnych dni na sekundę. Zmiana poziomu zachowuje datę i ułamek aktualnego dnia. Zegar nie pomija kroków.
+
+Wybierz **Do wydarzenia** albo naciśnij E, aby przewinąć do najbliższego ukończenia inwestycji. Status pokazuje region (jeżeli wszystkie projekty dotyczą tego samego regionu), datę, pozostałe dni i liczbę projektów. Wszystkie zlecenia kończące się tego dnia są rozliczane razem, a przewijanie zatrzymuje się po utworzeniu raportów. Space, ponowne E, **Zatrzymaj**, wybór zwykłej szybkości, menu zapisu, wczytanie gry i utrata fokusu zatrzymują przewijanie. Każdy wykonany dzień pozostaje w stanie kampanii.
 
 ## Finanse państwa
 
