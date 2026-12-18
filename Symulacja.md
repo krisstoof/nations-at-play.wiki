@@ -1,0 +1,46 @@
+<!-- nap-wiki 50b8342e47c8b3f8b916314ed90442138e55f7dc4da7c76705747fcf850de024 -->
+# Gospodarka i ludność
+
+## Finanse państwa
+
+Górny pasek rozróżnia środki dostępne na nowe inwestycje, wynik netto od początku miesiąca oraz prognozowany dzienny wpływ. Prognoza nie jest zaksięgowanym przychodem i może się zmienić. Gwiazdka oznacza niepełne dane regionalne. Brak danych nie jest zerem.
+
+Panel pokazuje stan otwarcia, przekazane środki, wydatki, stan bieżący i poprzednie rozliczenie. Dostępne środki to stan otwarcia plus przekazany wkład minus wydatki. Całkowity podatek jest informacyjny; do budżetu inwestycyjnego trafia jego część. Koszt projektu jest pobierany przy zatwierdzeniu, także podczas pauzy.
+
+## Raport ukończenia inwestycji
+
+Po zastosowaniu efektu infrastruktury silnik zapisuje niezmienny raport projektu. Raport porównuje istniejącym kalkulatorem gospodarki stan regionu bezpośrednio przed zmianą i stan po niej, przy tej samej populacji oraz konfiguracji. Nie księguje ponownie produkcji, podatków ani wpływów. Dzienny model gospodarki korzysta z nowego poziomu infrastruktury od następnego kroku; migracja i zmiana populacji nie są przypisywane efektowi projektu.
+
+Raport podaje faktycznie pobrany koszt i daty, infrastrukturę oraz dzienną produkcję, podatki i wkład do budżetu inwestycyjnego. Wartości modelowe nie gwarantują przyszłego dochodu. Jeżeli populacja jest nieznana, wynik gospodarczy pozostaje nieznany. Raporty ukończonych projektów są dostępne z przycisku „Wyniki inwestycji” po zniknięciu krótkiego powiadomienia i pozostają częścią zapisu kampanii. „Pokaż region” zaznacza region i otwiera jego panel.
+
+Przykład przy populacji 100 000: infrastruktura 25 → 27, produkcja 9 000 000 → 9 090 000 PLN/d, podatki rosną o 9 000 PLN/d, a wkład do budżetu inwestycyjnego o 90 PLN/d. To prognoza wynikająca z parametrów modelu przy stałej populacji, nie gwarantowana kwota przyszłych wpływów.
+
+## Co daje inwestycja
+
+W prototypie państwo zaczyna z budżetem inwestycyjnym 5 mld PLN, a region z infrastrukturą 25/100. To ustawienia balansu gry. Źródłowe dane ludności GUS mają datę 31.12.2024.
+
+| Projekt | Koszt | Czas gry | Wzrost indeksu |
+|---|---:|---:|---:|
+| Mały | 50 mln PLN | 30 dni | +2 |
+| Średni | 200 mln PLN | 90 dni | +5 |
+| Duży | 500 mln PLN | 180 dni | +10 |
+
+**Przykład na danych testowych.** W regionie o 100 000 mieszkańców model zakłada 45 000 pracujących. Przy indeksie 25 dzienna produkcja modelowa wynosi 9 mln PLN. Mały projekt podnosi indeks do 27. Przy tej samej populacji produkcja rośnie do 9,09 mln PLN. Podatki rosną o 9 000 PLN, a dzienny wkład do budżetu inwestycyjnego o 90 PLN. Pozostałe regiony również zasilają budżet.
+
+## Dlaczego prognoza może różnić się od wyniku
+
+Prognoza zmienia jeden parametr, infrastrukturę. Rozliczenie używa stanu z początku dnia. W trakcie projektu liczba mieszkańców mogła się zmienić. Porównaj datę, populację i wynik pierwszego pełnego dnia z nowym indeksem. Dzienna produkcja modelowa, podatki i pieniądze na inwestycje to trzy różne wartości.
+
+## Jak odczytać migrację
+
+Wybierz **Zmiana ludności**, aby porównać otwarcie i zamknięcie ostatniego rozliczonego miesiąca. Strzałki ▲ i ▼ oznaczają wzrost i spadek, = oznacza zero, a kreska oznacza brak danych. Daty w legendzie obejmują faktyczne dni porównania. Na początku kampanii porównanie pojawi się po pierwszym zamknięciu miesiąca.
+
+Na granicy miesiąca mieszkańcy mogą przenieść się do atrakcyjniejszego regionu z wolnymi mieszkaniami. Przeniesienie 100 osób pomiędzy regionami daje zmiany −100 i +100. Suma krajowa pozostaje taka sama. Historyczny pomiar GUS pozostaje punktem odniesienia. Powiatów nie dodajemy do sumy ich województwa. Brak danych nie oznacza zera.
+
+Przez około 6 sekund po ukończeniu inwestycji mapa pokazuje wyróżniony obrys i wzrost infrastruktury w punktach. W ustawieniu **Animacje** można wyłączyć płynne przejścia. Po wygaśnięciu otwórz **Wyniki inwestycji**, wybierz raport i kliknij **Pokaż region**, aby ponownie zobaczyć jego efekt. Automatyczne wyróżnienie zostawia kamerę, wybór i zegar tam, gdzie były.
+
+[Inwestycje](https://github.com/krisstoof/nations-at-play/blob/main/docs/architecture/INFRASTRUCTURE_INVESTMENTS.md) · [Wzory i jednostki](https://github.com/krisstoof/nations-at-play/blob/main/docs/architecture/REGIONAL_ECONOMY.md) · [Migracje](https://github.com/krisstoof/nations-at-play/blob/main/docs/architecture/REGIONAL_MIGRATION.md)
+
+---
+
+[Start](Home) · [Kampania](Pierwsza-kampania) · [Symulacja](Symulacja) · [Wydania](Wydania) · [Rozwój](Rozwoj) · [Pomoc](Pomoc)
