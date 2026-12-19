@@ -1,4 +1,4 @@
-<!-- nap-wiki 66fd6d75fd6490ad3cde1be645543b524df196b5403fdbc0a1b48bab04fe3c1b -->
+<!-- nap-wiki 1e1531125f2fe367aac9ea68fad566967416308dc9e8ef76a6adaf616214aa38 -->
 # Gospodarka i ludność
 
 ## Tempo i wydarzenia
@@ -17,7 +17,7 @@ Panel pokazuje stan otwarcia, przekazane środki, wydatki, stan bieżący i popr
 
 Po zastosowaniu efektu infrastruktury silnik zapisuje niezmienny raport projektu. Raport porównuje istniejącym kalkulatorem gospodarki stan regionu bezpośrednio przed zmianą i stan po niej, przy tej samej populacji oraz konfiguracji. Nie księguje ponownie produkcji, podatków ani wpływów. Dzienny model gospodarki korzysta z nowego poziomu infrastruktury od następnego kroku; migracja i zmiana populacji nie są przypisywane efektowi projektu.
 
-Raport podaje faktycznie pobrany koszt i daty, infrastrukturę oraz dzienną produkcję, podatki i wkład do budżetu inwestycyjnego. Wartości modelowe nie gwarantują przyszłego dochodu. Jeżeli populacja jest nieznana, wynik gospodarczy pozostaje nieznany. Raporty ukończonych projektów są dostępne z przycisku „Wyniki inwestycji” po zniknięciu krótkiego powiadomienia i pozostają częścią zapisu kampanii. „Pokaż region” zaznacza region i otwiera jego panel.
+Raport podaje faktycznie pobrany koszt i daty, infrastrukturę oraz dzienną produkcję, podatki i wkład do budżetu inwestycyjnego. Wartości modelowe nie gwarantują przyszłego dochodu. Jeżeli populacja jest nieznana, wynik gospodarczy pozostaje nieznany. Przyciskiem **Dziennik** lub skrótem J otworzysz historię zakończonych inwestycji; powiadomienie o ukończeniu prowadzi bezpośrednio do konkretnego raportu. W dzienniku możesz wyszukiwać region bez względu na wielkość liter i polskie znaki, filtrować region, skalę i okres względem daty kampanii, sortować oraz przechodzić po 100 wpisów. **Pokaż region** zaznacza region i otwiera jego panel. Historia raportów pozostaje częścią zapisu kampanii.
 
 Przykład przy populacji 100 000: infrastruktura 25 → 27, produkcja 9 000 000 → 9 090 000 PLN/d, podatki rosną o 9 000 PLN/d, a wkład do budżetu inwestycyjnego o 90 PLN/d. To prognoza wynikająca z parametrów modelu przy stałej populacji, nie gwarantowana kwota przyszłych wpływów.
 
@@ -43,7 +43,7 @@ Wybierz **Zmiana ludności**, aby porównać otwarcie i zamknięcie ostatniego r
 
 Na granicy miesiąca mieszkańcy mogą przenieść się do atrakcyjniejszego regionu z wolnymi mieszkaniami. Przeniesienie 100 osób pomiędzy regionami daje zmiany −100 i +100. Suma krajowa pozostaje taka sama. Historyczny pomiar GUS pozostaje punktem odniesienia. Powiatów nie dodajemy do sumy ich województwa. Brak danych nie oznacza zera.
 
-Przez około 6 sekund po ukończeniu inwestycji mapa pokazuje wyróżniony obrys i wzrost infrastruktury w punktach. W ustawieniu **Animacje** można wyłączyć płynne przejścia. Po wygaśnięciu otwórz **Wyniki inwestycji**, wybierz raport i kliknij **Pokaż region**, aby ponownie zobaczyć jego efekt. Automatyczne wyróżnienie zostawia kamerę, wybór i zegar tam, gdzie były.
+Przez około 6 sekund po ukończeniu inwestycji mapa pokazuje wyróżniony obrys i wzrost infrastruktury w punktach. W ustawieniu **Animacje** można wyłączyć płynne przejścia. Po wygaśnięciu otwórz **Dziennik**, wybierz raport i kliknij **Pokaż region**, aby ponownie zobaczyć jego efekt. Automatyczne wyróżnienie zostawia kamerę, wybór i zegar tam, gdzie były.
 
 [Inwestycje](https://github.com/krisstoof/nations-at-play/blob/main/docs/architecture/INFRASTRUCTURE_INVESTMENTS.md) · [Wzory i jednostki](https://github.com/krisstoof/nations-at-play/blob/main/docs/architecture/REGIONAL_ECONOMY.md) · [Migracje](https://github.com/krisstoof/nations-at-play/blob/main/docs/architecture/REGIONAL_MIGRATION.md)
 

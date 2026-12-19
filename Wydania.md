@@ -1,4 +1,4 @@
-<!-- nap-wiki b4f48b85c1429290068205a0159ca4d52f9b280d7150097e67e8044934af9810 -->
+<!-- nap-wiki 7120c18baf33d2aed8f3ce9a30b4a1c63ac1b932bf0e27332aa89ddc3dddcc25 -->
 # Europa i kolejne wydania
 
 Daty przeglądów i zależności utrzymujemy w [planie #52](https://github.com/krisstoof/nations-at-play/issues/52). [Milestones](https://github.com/krisstoof/nations-at-play/milestones) pokazują postęp zadań, a [Releases](https://github.com/krisstoof/nations-at-play/releases) udostępnione wersje.
@@ -7,6 +7,7 @@ Daty przeglądów i zależności utrzymujemy w [planie #52](https://github.com/k
 
 - [#79](https://github.com/krisstoof/nations-at-play/issues/79) dodaje oznaczenia ukończonych inwestycji na mapie i warstwę zmian ludności za ostatni zamknięty miesiąc.
 - [#80](https://github.com/krisstoof/nations-at-play/issues/80) dodaje pięć szybkości symulacji i przewijanie do najbliższego raportu ukończenia inwestycji.
+- [#81](https://github.com/krisstoof/nations-at-play/issues/81) dodaje dziennik zdarzeń z wyszukiwaniem, filtrami i powrotem do raportów inwestycji po zniknięciu powiadomień.
 
 ## M3 · od Polski do Europy
 

@@ -1,4 +1,4 @@
-<!-- nap-wiki ee4837a9cb68ce9a56dc6bd5b5efb381fa669d7932555f6114777ee41195bc87 -->
+<!-- nap-wiki 28dd4943d4abe058806586d8ac7742b9067c54bca386787ca29c94067d1ee351 -->
 # Pomoc i zgłoszenia
 
 | Objaw | Co sprawdzić |
@@ -7,6 +7,8 @@
 | Są województwa, brakuje powiatów | Sprawdź, czy import objął TERC. Przy kompletnych danych przybliż mapę do około 4×. |
 | Mapa się nie przesuwa | Zacznij przeciąganie prawym lub środkowym przyciskiem nad mapą. Sprawdź, czy problem występuje także po zwinięciu panelu. |
 | Po wczytaniu nic się nie zmienia | Wznów czas. Pauza po odczycie jest zamierzona. |
+| Nie widzę ukończonej inwestycji | Otwórz **Dziennik** przyciskiem na górnym pasku lub J. Wyczyść filtry; przycisk powiadomienia otwiera dokładny raport także wtedy, gdy aktywne kryteria go ukrywały. |
+| Skrót J wpisuje się do wyszukiwarki | Skrót jest wyłączony, gdy fokus ma pole tekstowe. Kliknij mapę lub inną kontrolkę i użyj J, aby przełączyć dziennik. |
 | Nie można przewinąć do wydarzenia | Przycisk jest dostępny, gdy kraj ma aktywną inwestycję. Pokaż raport ukończenia albo rozpocznij projekt. |
 | Przewijanie do inwestycji zatrzymało się | To może oznaczać ukończenie wszystkich zleceń z tej samej daty, utratę fokusu, ręczne zatrzymanie albo błąd kroku. Sprawdź datę i raporty inwestycji. |
 | Koszt pojawił się od razu, produkcja jeszcze nie wzrosła | Koszt rozlicza się przy akceptacji. Sprawdź pozostały czas projektu i kolejny dzień po zakończeniu. |
