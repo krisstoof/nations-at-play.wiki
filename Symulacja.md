@@ -1,4 +1,4 @@
-<!-- nap-wiki 1e1531125f2fe367aac9ea68fad566967416308dc9e8ef76a6adaf616214aa38 -->
+<!-- nap-wiki 4af73cd5fa17742a1cf443ff3bba39c1a648442d47a17a30069554a3263e38a7 -->
 # Gospodarka i ludność
 
 ## Tempo i wydarzenia
@@ -38,6 +38,10 @@ W prototypie państwo zaczyna z budżetem inwestycyjnym 5 mld PLN, a region z in
 Prognoza zmienia jeden parametr, infrastrukturę. Rozliczenie używa stanu z początku dnia. W trakcie projektu liczba mieszkańców mogła się zmienić. Porównaj datę, populację i wynik pierwszego pełnego dnia z nowym indeksem. Dzienna produkcja modelowa, podatki i pieniądze na inwestycje to trzy różne wartości.
 
 ## Jak odczytać migrację
+
+### Bieżące sygnały regionalne
+
+Po zamknięciu miesiąca dziennik i porównanie regionów pokazują sygnały modelu: ujemne saldo migracji, brak wolnych miejsc w atrakcyjniejszym regionie, infrastrukturę co najmniej 10 punktów poniżej średniej znanych regionów oraz niepokryty koszt utrzymania na poziomie kraju. Braki danych nie tworzą nowego sygnału; gdy uniemożliwiają ocenę już aktywnego warunku, dziennik pokazuje brak danych zamiast fałszywego ustąpienia. Sygnał mieszkaniowy nie dowodzi przyczyny odpływu, a koszt kraju nie wskazuje regionu. Utrzymujący się warunek aktualizuje jeden wpis; potwierdzone ustąpienie go zamyka, a późniejszy powrót rozpoczyna nowe wystąpienie. Sygnały nie uruchamiają wydatków ani pauzy. Na obecnym etapie pojemność mieszkaniowa wynika ze scenariusza i gracz nie może jej bezpośrednio zwiększyć przez budowę mieszkań; dostępne inwestycje rozwijają infrastrukturę. Szczegóły opisuje [kontrakt sygnałów regionalnych](../architecture/REGIONAL_PROBLEM_SIGNALS.md).
 
 Wybierz **Zmiana ludności**, aby porównać otwarcie i zamknięcie ostatniego rozliczonego miesiąca. Strzałki ▲ i ▼ oznaczają wzrost i spadek, = oznacza zero, a kreska oznacza brak danych. Daty w legendzie obejmują faktyczne dni porównania. Na początku kampanii porównanie pojawi się po pierwszym zamknięciu miesiąca.
 
